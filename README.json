@@ -124,7 +124,7 @@
             "open_issues": 1,
             "owner": "monome",
             "repo": "norns-shield",
-            "stars": 650,
+            "stars": 651,
             "topics": []
           },
           "first_seen": "2026-08-28T19:29:52.019Z"
@@ -277,7 +277,7 @@
             "id": 124693844,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:26:37Z",
+            "last_commit": "2026-11-29T11:00:56Z",
             "open_issues": 1,
             "owner": "midilab",
             "repo": "aciduino",
@@ -606,7 +606,7 @@
             "open_issues": 3,
             "owner": "lonesoulsurfer",
             "repo": "Acid_Drip_Bassline_and_Drum_Synth",
-            "stars": 121,
+            "stars": 122,
             "topics": [
               "arduino",
               "diy-electronics",
@@ -1608,7 +1608,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:17:23.997Z",
+    "last_updated": "2026-11-29T16:24:29.421Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of open-source synths 🎹",
@@ -1620,7 +1620,7 @@
       "open_issues": 1,
       "owner": "Atarity",
       "repo": "diy-synths",
-      "stars": 601,
+      "stars": 602,
       "topics": [
         "awesome-list",
         "diy",
