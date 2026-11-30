@@ -22,7 +22,7 @@ your building experience.
 10. [SC1000](https://github.com/rasteri/SC1000/tree/master) ⭐ 361 | 🐛 28 | 🌐 C | 📅 2023-12-21 — Portable digital scratch instrument
 11. [PicoStepSeq](https://github.com/todbot/picostepseq) ⭐ 353 | 🐛 3 | 🌐 C | 📅 2025-10-19 — 8-step MIDI sequencer
 12. [Aciduino](https://github.com/midilab/aciduino/tree/master/v1/) ⭐ 339 | 🐛 1 | 🌐 C++ | 📅 2026-11-29 — Roland TB-303 step sequencer clone aimed for live interaction
-13. [CHOMPI](https://github.com/CHOMPI-Club/CHOMPI) ⭐ 331 | 🐛 0 | 🌐 C++ | 📅 2026-09-29 — Chromatic sampler and tape-music instrument
+13. [CHOMPI](https://github.com/CHOMPI-Club/CHOMPI) ⭐ 332 | 🐛 0 | 🌐 C++ | 📅 2026-09-29 — Chromatic sampler and tape-music instrument
 14. [Kastle](https://github.com/bastl-instruments/kastle) ⭐ 269 | 🐛 10 | 🌐 C | 📅 2025-01-29 — Lo-fi, pocketable modular synth
 15. [Moduleur](https://github.com/shmoergh/moduleur) ⭐ 226 | 🐛 11 | 🌐 HTML | 📅 2026-10-27 — Double-voice analog modular design with a touch of digital magic
 16. [Polaron](https://github.com/zueblin/Polaron) ⭐ 226 | 🐛 0 | 🌐 C++ | 📅 2020-09-05 — Digital drum machine based on Teensy 3
@@ -110,4 +110,4 @@ your building experience.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
