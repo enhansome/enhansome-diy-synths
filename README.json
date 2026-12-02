@@ -95,7 +95,7 @@
             "open_issues": 0,
             "owner": "shanteacontrols",
             "repo": "OpenDeck",
-            "stars": 968,
+            "stars": 969,
             "topics": [
               "midi",
               "midi-controller",
@@ -277,7 +277,7 @@
             "id": 124693844,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-29T11:00:56Z",
+            "last_commit": "2026-12-01T10:58:51Z",
             "open_issues": 1,
             "owner": "midilab",
             "repo": "aciduino",
@@ -455,7 +455,7 @@
             "open_issues": 5,
             "owner": "schollz",
             "repo": "pikocore",
-            "stars": 187,
+            "stars": 188,
             "topics": [
               "pico",
               "pikocore",
@@ -713,7 +713,7 @@
             "open_issues": 7,
             "owner": "mattvenn",
             "repo": "teensy-audio-fx",
-            "stars": 96,
+            "stars": 97,
             "topics": []
           },
           "first_seen": "2026-08-28T19:29:52.019Z"
@@ -1042,7 +1042,7 @@
             "open_issues": 0,
             "owner": "rob-scape",
             "repo": "noisferatu",
-            "stars": 46,
+            "stars": 47,
             "topics": []
           },
           "first_seen": "2026-08-28T19:29:52.019Z"
@@ -1608,7 +1608,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:24:21.556Z",
+    "last_updated": "2026-12-02T04:46:17.200Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of open-source synths 🎹",
@@ -1620,7 +1620,7 @@
       "open_issues": 1,
       "owner": "Atarity",
       "repo": "diy-synths",
-      "stars": 602,
+      "stars": 603,
       "topics": [
         "awesome-list",
         "diy",
