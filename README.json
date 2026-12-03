@@ -95,7 +95,7 @@
             "open_issues": 0,
             "owner": "shanteacontrols",
             "repo": "OpenDeck",
-            "stars": 969,
+            "stars": 970,
             "topics": [
               "midi",
               "midi-controller",
@@ -142,7 +142,7 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-10-13T05:51:43Z",
-            "open_issues": 133,
+            "open_issues": 139,
             "owner": "xiphonics",
             "repo": "picoTracker",
             "stars": 525,
@@ -166,7 +166,7 @@
             "open_issues": 76,
             "owner": "BenjaminPoilve",
             "repo": "minichord",
-            "stars": 477,
+            "stars": 478,
             "topics": []
           },
           "first_seen": "2026-08-28T19:29:52.019Z"
@@ -281,7 +281,7 @@
             "open_issues": 1,
             "owner": "midilab",
             "repo": "aciduino",
-            "stars": 339,
+            "stars": 340,
             "topics": [
               "303",
               "arduino",
@@ -339,6 +339,38 @@
         },
         {
           "node_type": "item",
+          "title": "Polaron",
+          "description": "Digital drum machine based on Teensy 3",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A DIY drum machine for the teensy microcontroller (hardware / software) ",
+            "homepage": null,
+            "id": 148971267,
+            "language": "C++",
+            "license": null,
+            "last_commit": "2020-09-05T12:28:45Z",
+            "open_issues": 0,
+            "owner": "zueblin",
+            "repo": "Polaron",
+            "stars": 227,
+            "topics": [
+              "arduino",
+              "audio",
+              "diy",
+              "drummachine",
+              "hardware",
+              "polaron",
+              "sequencer",
+              "synthesizer",
+              "teensy",
+              "teensyduino"
+            ]
+          },
+          "first_seen": "2026-08-28T19:29:52.019Z"
+        },
+        {
+          "node_type": "item",
           "title": "Moduleur",
           "description": "Double-voice analog modular design with a touch of digital magic",
           "children": [],
@@ -361,38 +393,6 @@
               "hardware-designs",
               "modular",
               "synthesizer"
-            ]
-          },
-          "first_seen": "2026-08-28T19:29:52.019Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Polaron",
-          "description": "Digital drum machine based on Teensy 3",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A DIY drum machine for the teensy microcontroller (hardware / software) ",
-            "homepage": null,
-            "id": 148971267,
-            "language": "C++",
-            "license": null,
-            "last_commit": "2020-09-05T12:28:45Z",
-            "open_issues": 0,
-            "owner": "zueblin",
-            "repo": "Polaron",
-            "stars": 226,
-            "topics": [
-              "arduino",
-              "audio",
-              "diy",
-              "drummachine",
-              "hardware",
-              "polaron",
-              "sequencer",
-              "synthesizer",
-              "teensy",
-              "teensyduino"
             ]
           },
           "first_seen": "2026-08-28T19:29:52.019Z"
@@ -455,7 +455,7 @@
             "open_issues": 5,
             "owner": "schollz",
             "repo": "pikocore",
-            "stars": 188,
+            "stars": 190,
             "topics": [
               "pico",
               "pikocore",
@@ -476,7 +476,7 @@
             "id": 679110604,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-25T18:33:57Z",
+            "last_commit": "2026-12-03T03:53:08Z",
             "open_issues": 15,
             "owner": "schollz",
             "repo": "_core",
@@ -602,8 +602,8 @@
             "id": 1264548131,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-14T06:24:52Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-03T08:10:15Z",
+            "open_issues": 4,
             "owner": "lonesoulsurfer",
             "repo": "Acid_Drip_Bassline_and_Drum_Synth",
             "stars": 122,
@@ -1608,7 +1608,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T04:46:17.200Z",
+    "last_updated": "2026-12-03T09:14:44.695Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of open-source synths 🎹",
@@ -1620,7 +1620,7 @@
       "open_issues": 1,
       "owner": "Atarity",
       "repo": "diy-synths",
-      "stars": 603,
+      "stars": 606,
       "topics": [
         "awesome-list",
         "diy",
